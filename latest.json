@@ -1,0 +1,8 @@
+{
+ "version": "1.9.5",
+ "file": "BasmaPaie-Setup.exe",
+ "sha256": "d8979bbc0dd9642c64b0336af9ee04c709c09dc3f56b20704932918982b62aec",
+ "size": 15013637,
+ "notes": "L'icône du bureau prend le nouveau logo dès la mise à jour, sans redémarrer Windows.",
+ "sig": "0cgYiUjWjRDEQ7CaKYNapaZnO4B2H9Ui6k3zFKw7Cw0GQ6YqGFVFJGtObreEjH/1de7vSbirZ+QuvJYP7YMpAw=="
+}
